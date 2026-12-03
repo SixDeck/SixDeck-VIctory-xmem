@@ -1,0 +1,26 @@
+# Build outputs & dependencies
+/target/
+/deps/
+/release/
+
+# Local runtime state, game dumps, shader caches, saves & logs
+/local/
+*.log
+*.rpf
+*.xvd
+*.tar.zst
+*.tar.gz
+*.zip
+
+# Personal overrides & credentials
+run.conf
+deploy.env
+.env
+*.key
+id_ed25519*
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.bak*
+*.swp

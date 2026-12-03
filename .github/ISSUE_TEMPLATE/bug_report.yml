@@ -1,0 +1,72 @@
+name: Bug Report
+description: Report a crash, visual glitch, or installation issue on Steam Deck
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please run `./scripts/diagnostic.sh` on your Steam Deck and attach `local/run/diagnostic-report.txt`.
+        **Reminder:** Never attach copyrighted game files, dumps, shaders, or save files.
+
+  - type: dropdown
+    id: model
+    attributes:
+      label: Steam Deck Model
+      options:
+        - Steam Deck OLED
+        - Steam Deck LCD
+    validations:
+      required: true
+
+  - type: dropdown
+    id: uma
+    attributes:
+      label: BIOS UMA Frame Buffer Size
+      options:
+        - 4G (Recommended)
+        - 1G (Stock)
+        - 2G
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Active SixDeck-VIctory Profile
+      options:
+        - Balanced (Default)
+        - Quality (0.6 scale)
+        - Low-RAM (1G)
+        - FSR 3.1 + FG Experimental
+        - Custom
+    validations:
+      required: true
+
+  - type: dropdown
+    id: storage
+    attributes:
+      label: Dump Storage Layout
+      options:
+        - 100% Internal NVMe
+        - Hybrid (NVMe + USB/microSD)
+        - Direct External USB / microSD
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the issue and steps to reproduce.
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: Diagnostic Report (`local/run/diagnostic-report.txt`)
+      description: Paste or attach the output of `./scripts/diagnostic.sh`.
+      render: text
+    validations:
+      required: true

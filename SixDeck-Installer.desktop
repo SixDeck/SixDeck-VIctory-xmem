@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SixDeck-VIctory Installer
+Comment=1-Click Steam Deck Setup Wizard for SixDeck-VIctory
+Exec=bash -c 'dir=$(dirname "%k"); exec bash "$dir/scripts/install-sixdeck.sh"'
+Icon=applications-games
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=true
